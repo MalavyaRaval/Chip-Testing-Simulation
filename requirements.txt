@@ -1,0 +1,10 @@
+redis.asyncio
+pydantic-settings
+fastapi
+uvicorn
+pydantic
+motor
+redis
+asyncio
+python-dotenv
+httpx
